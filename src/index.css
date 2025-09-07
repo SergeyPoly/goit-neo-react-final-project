@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Inter;
+  src: url("../src/assets/fonts/Inter-Regular.ttf");
+}
+
+@theme {
+  --color-main: #101828;
+  --color-badges: #F2F4F7;
+  --color-inputs: #F7F7F7;
+  --color-gray-light: #DADDE1;
+  --color-gray: #6C717B;
+  --color-text: #475467;
+  --color-rating: #FFC531;
+  --color-button: #E44848;
+  --color-button-hover: #D84343;
+  --font-inter: Inter, "sans-serif";
+}
