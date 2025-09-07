@@ -1,12 +1,34 @@
-# React + Vite
+# Test Task TravelTrucks by SERGEY POLY
+This is a simple single-page application (SPA) for searching and viewing campers information. It was designed to demonstrate modern development approaches using React.js, Redux Toolkit and Tailwind CSS.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Features**
+* Campers Search: Filtering by location, features and vehicle type.
+* Favorites: Save campers you like to favorites list.
+* Detailed View: View detailed information about each camper including specifications, features, and reviews.
+* Booking Form: Submit booking requests for selected camper.
 
-Currently, two official plugins are available:
+**Technologies**
+* React: A library for building user interfaces, enabling you to construct complex interfaces from reusable components.
+* Redux Toolkit: The official toolset for Redux, simplifying state management and reducing boilerplate code.
+* Tailwind CSS: A utility-first CSS framework for rapid and flexible styling.
+* Axios: A promise-based HTTP client for making API requests.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### Getting Started
+Follow these steps to get the application up and running on your local machine.
+1. **Clone the Repository**
+```bash
+   git clone https://github.com/SergeyPoly/goit-neo-react-final-project.git
+   cd goit-neo-react-final-project
+```
+2. **Install Dependencies**
+```bash
+   npm install
+```
 
-## Expanding the ESLint configuration
+3. **Run the Application**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Once all dependencies are installed and the server is running, start the application:
+```bash
+   npm run dev
+```
+The application will be available at http://localhost:5173/.
